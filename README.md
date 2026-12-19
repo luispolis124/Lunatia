@@ -8,6 +8,10 @@
 
 Standalone 3D voxel engine in **Java + LWJGL 3** with modern OpenGL (VAO/VBO/Shaders), focused on architectural clarity, rendering study, and lightweight `16×16` asset pipelines.
 
+### Play & Support the Project
+If you want to play **Lunatia** or support its development, visit the official page on itch.io:
+- **[Play / Support on itch.io](https://luispolis124.itch.io/lunatia-voxel)**
+
 ### What you can study here
 - **Rendering & Draw Calls:** batching/grouping by texture/shader, face culling, depth mask management, and GPU resource cleanup.
 - **World & Chunks:** procedural generation, safe block lookups, and collisions (`WorldManager.java`).
@@ -34,6 +38,10 @@ Distributed under the **MIT** License. See `LICENSE`.
 ## Português (Brasil)
 
 Motor voxel 3D standalone em **Java + LWJGL 3** com OpenGL moderno (VAO/VBO/Shaders), foco em clareza arquitetural, estudo de renderização e pipelines leves de assets `16×16`.
+
+### Jogue e Apoie o Projeto
+Se quiser jogar **Lunatia** ou apoiar o desenvolvimento do projeto, acesse a página oficial no itch.io:
+- **[Jogar / Apoiar no itch.io](https://luispolis124.itch.io/lunatia-voxel)**
 
 ### O que você pode estudar aqui
 - **Renderização e Draw Calls:** agrupamento por textura/shader, face culling, depth mask e limpeza de recursos GPU.

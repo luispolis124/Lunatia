@@ -19,7 +19,6 @@ Standalone 3D voxel engine in **Java + LWJGL 3** with modern OpenGL (VAO/VBO/Sha
 - `src/main/java/org/lunatia/` — engine and entity source code
 - `src/main/resources/textures/items/` — `16×16` icons (blocks, buckets, food, tools, and swords)
 - `docs/` — quick guides on architecture and sprite creation
-- `web/` — static website (`index.html`, `modslist.html`, `addonslist.html`, `textureslist.html`, `serverslist.html`, `hosting.html`)
 
 ### How to Contribute / Study
 1. **Fork** the repository.
@@ -47,7 +46,6 @@ Motor voxel 3D standalone em **Java + LWJGL 3** com OpenGL moderno (VAO/VBO/Shad
 - `src/main/java/org/lunatia/` — código-fonte do motor e entidades
 - `src/main/resources/textures/items/` — ícones `16×16` (blocos, baldes, comida, ferramentas e espadas)
 - `docs/` — guias rápidos de arquitetura e criação de sprites
-- `web/` — site estático (`index.html`, `modslist.html`, `addonslist.html`, `textureslist.html`, `serverslist.html`, `hosting.html`)
 
 ### Como Contribuir / Estudar
 1. Faça um **fork** do repositório.

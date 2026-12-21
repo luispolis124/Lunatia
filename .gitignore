@@ -37,6 +37,13 @@ pom.xml.versionsBackup
 pom.xml.next
 release.properties
 
+# Native libraries & GPU/shader caches (LWJGL / OpenGL)
+natives/
+*.dll
+*.so
+*.dylib
+shader_cache/
+
 # IDEs (Eclipse, IntelliJ, VS Code)
 .classpath
 .project
@@ -47,12 +54,29 @@ bin/
 *.iml
 .vscode/
 
-# OS & Temp files
+# Editors & temp files
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+
+# Test reports
+test-output/
+reports/
+*.dumpstream
+
+# OS files
 .DS_Store
 Thumbs.db
+ehthumbs.db
 desktop.ini
 
 # Lunatia runtime / local data
 saves/
 worlds/
 screenshots/
+*.zst
+*.local
+.env
+config.local.json

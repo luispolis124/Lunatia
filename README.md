@@ -1,4 +1,4 @@
-# Lunatia (LunaWorld)
+# Lunatia (formerly LunaWorld)
 
 [English](#english) | [Português (Brasil)](#português-brasil)
 
@@ -6,13 +6,15 @@
 
 ## English
 
-**Lunatia** — also known as **LunaWorld** — is a standalone 3D voxel engine built from scratch in **Java 21 + LWJGL 3** with modern OpenGL (VAO/VBO/Shaders).
+**Lunatia** *(formerly LunaWorld)* is an open-source standalone 3D voxel engine and sandbox game built from scratch in **Java 21 + LWJGL 3** with modern OpenGL (VAO/VBO/Shaders).
 
-### Why Lunatia (LunaWorld) is special
+> **About the names:** *Lunatia* is the current name of the engine, repository, and codebase (`org.lunatia`), formerly developed/referred to as *LunaWorld*.
+
+### Why Lunatia is special
 Built with architectural clarity, independence, and lightweight `16×16` asset pipelines in mind, Lunatia avoids heavy or proprietary game dependencies. It combines a study-friendly codebase with real sandbox features—such as dynamic seasonal cycles, fast chunk management, responsive first-person rendering, and custom progression tiers.
 
 ### Play & Support the Project
-If you want to play **Lunatia (LunaWorld)** or support its development, visit the official page on itch.io:
+If you want to play **Lunatia** or support its development, visit the official page on itch.io:
 - **[Play / Support on itch.io](https://luispolis124.itch.io/lunatia-voxel)**
 
 ### What you can study & explore here
@@ -26,7 +28,7 @@ If you want to play **Lunatia (LunaWorld)** or support its development, visit th
 - **Clean & Lightweight Stack:** Java 21, LWJGL 3, JOML, FastUtil, Zstd compression, and structured logging—with Gradle and Maven build support.
 
 ### Project Structure
-- `src/main/java/org/lunatia/` — engine, rendering, seasons, and entity source code
+- `src/main/java/org/lunatia/` — Lunatia engine, rendering, seasons, and entity source code
 - `src/main/resources/textures/items/` — `16×16` icons (blocks, buckets, food, tools, and swords)
 - `docs/` — quick guides on architecture and sprite creation
 
@@ -48,13 +50,15 @@ Distributed under the **MIT** License. See `LICENSE`.
 
 ## Português (Brasil)
 
-O **Lunatia** — também conhecido como **LunaWorld** — é um motor voxel 3D standalone construído do zero em **Java 21 + LWJGL 3** com OpenGL moderno (VAO/VBO/Shaders).
+**Lunatia** *(anteriormente LunaWorld)* é um motor voxel 3D open-source standalone e jogo sandbox construído do zero em **Java 21 + LWJGL 3** com OpenGL moderno (VAO/VBO/Shaders).
 
-### Por que o Lunatia (LunaWorld) é especial
-Criado com foco em clareza arquitetural, independência e pipelines leves de assets `16×16`, o Lunatia evita dependências pesadas ou proprietárias. Ele une um código-fonte organizado para estudo com recursos reais de sandbox — como estações do ano dinâmicas, gerenciamento rápido de chunks, renderização de mão em primeira pessoa e progressão própria de equipamentos.
+> **Sobre os nomes:** *Lunatia* é o nome atual do motor, do repositório e do pacote no código-fonte (`org.lunatia`), anteriormente referido como *LunaWorld*.
+
+### Por que a Lunatia é especial
+Criada com foco em clareza arquitetural, independência e pipelines leves de assets `16×16`, a engine Lunatia evita dependências pesadas ou proprietárias. Ela une um código-fonte organizado para estudo com recursos reais de sandbox — como estações do ano dinâmicas, gerenciamento rápido de chunks, renderização de mão em primeira pessoa e progressão própria de equipamentos.
 
 ### Jogue e Apoie o Projeto
-Se quiser jogar **Lunatia (LunaWorld)** ou apoiar o desenvolvimento do projeto, acesse a página oficial no itch.io:
+Se quiser jogar **Lunatia** ou apoiar o desenvolvimento do projeto, acesse a página oficial no itch.io:
 - **[Jogar / Apoiar no itch.io](https://luispolis124.itch.io/lunatia-voxel)**
 
 ### O que você pode estudar e explorar aqui
@@ -68,12 +72,12 @@ Se quiser jogar **Lunatia (LunaWorld)** ou apoiar o desenvolvimento do projeto, 
 - **Stack Limpa e Leve:** Java 21, LWJGL 3, JOML, FastUtil, compressão Zstd e logs estruturados — com suporte a Gradle e Maven.
 
 ### Estrutura do Projeto
-- `src/main/java/org/lunatia/` — código-fonte do motor, renderização, estações e entidades
+- `src/main/java/org/lunatia/` — código-fonte do motor Lunatia, renderização, estações e entidades
 - `src/main/resources/textures/items/` — ícones `16×16` (blocos, baldes, comida, ferramentas e espadas)
 - `docs/` — guias rápidos de arquitetura e criação de sprites
 
 ### Como Compilar
-Você pode compilar o **Lunatia** com **Gradle** ou **Maven** (requer **Java 21**):
+Você pode compilar a **Lunatia** com **Gradle** ou **Maven** (requer **Java 21**):
 - **Gradle:** `gradlew.bat compileJava` (Windows) ou `./gradlew compileJava` (Linux/macOS)
 - **Maven:** `mvn compile`
 

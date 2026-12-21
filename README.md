@@ -44,7 +44,8 @@ You can build **Lunatia** using either **Gradle** or **Maven** (requires **Java 
 4. Open a **Pull Request** explaining what was changed or fixed.
 
 ### License
-Distributed under the **MIT** License. See `LICENSE`.
+- **Source Code:** Distributed under the **MIT** License. See `LICENSE`.
+- **Art & Assets:** Original `16×16` sprites, textures, and audio in `src/main/resources/` are **All Rights Reserved** and may not be redistributed or reused in other projects without permission.
 
 ---
 
@@ -88,4 +89,5 @@ Você pode compilar a **Lunatia** com **Gradle** ou **Maven** (requer **Java 21*
 4. Abra um **Pull Request** explicando o que foi alterado ou corrigido.
 
 ### Licença
-Distribuído sob licença **MIT**. Veja `LICENSE`.
+- **Código-fonte:** Distribuído sob licença **MIT**. Veja `LICENSE`.
+- **Artes e Assets:** Os sprites `16×16`, texturas e áudios originais em `src/main/resources/` possuem **todos os direitos reservados** e não podem ser redistribuídos ou reutilizados em outros projetos sem permissão.
